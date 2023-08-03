@@ -120,3 +120,19 @@ Implement a tool, named "Chess Wrench", which allows for resetting and repositio
 **5. User Interaction**
 
 * Task: Define and implement how the player will interact with the Chess Wrench, focusing on ease of use and intuitiveness. Its important to map out the mehcanics of both rotation and resetting, maybe one hit turns the table around and 2 hits reset?
+
+# Bauhaus Chess pieces
+Implement Bauhaus-styled chess pieces and provide a mechanism for players to switch between 2D and 3D piece sets.
+
+**1. Design Chess Pieces**
+
+* Task: Sketch and create 3D models of the Bauhaus chess pieces for both 2D and 3D representation. Ensure the pieces clearly represent the traditional roles (King, Queen, Rook, etc.) while adhering to the Bauhaus aesthetic.
+
+**2. Implement Chess Pieces in Game**
+
+* Task: Convert the 3D models into game assets and implement them into the game. The models should fit the existing game board and mesh well with other game elements.
+
+**3. Piece Set Switch Mechanism**
+
+* Task: Design and implement a user-friendly mechanism for players to switch between 2D and 3D chess pieces sets. This could be a menu option, an in-game object, or another solution.
+
