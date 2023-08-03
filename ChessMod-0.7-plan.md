@@ -67,7 +67,7 @@ Implement a chessboard using diamond and obsidian, instead of iron and coal, cap
 
 **2. Game Lifecycle Tracking**
 
-* Task: Implement functionality to track and display the current state of the game, including: Unassigned, Waiting for Player to Join, Waiting to Start, Playing, and Done.
+* Task: Implement functionality to track and display the current state of the game, including: Unassigned, Waiting for Player to Join, Waiting to Start, Playing, and Done. Update Elo scores and ranking updates, if the player is losing, winning, or stalemate
 * Outcome: The board should track the two players, their chosen side, and the current board state, allowing for transitions between these game states.
 
 **3. State Transition Guarantees**
