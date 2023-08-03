@@ -119,4 +119,4 @@ Implement a tool, named "Chess Wrench", which allows for resetting and repositio
 
 **5. User Interaction**
 
-* Task: Define and implement how the player will interact with the Chess Wrench, focusing on ease of use and intuitiveness. Its important to map out the mehcanics of both repositiong and resetting, maybe one hit turns the table around and 2 hits reset?
+* Task: Define and implement how the player will interact with the Chess Wrench, focusing on ease of use and intuitiveness. Its important to map out the mehcanics of both rotation and resetting, maybe one hit turns the table around and 2 hits reset?
