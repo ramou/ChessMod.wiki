@@ -8,7 +8,10 @@
 
 2. Initiating Entanglement
 
+
  Task: Develop a functionality that enables a user to right-click while sneaking on another quantum entangled chessboard that has been placed.
+
+**????**
  Outcome: This action should establish a link between the held chessboard and the state of the placed chessboard.
 
 3. Interactivity Post-Placement
